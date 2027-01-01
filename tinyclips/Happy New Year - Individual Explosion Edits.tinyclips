@@ -1,0 +1,1000 @@
+{
+  "schemaVersion": 4,
+  "id": "7ae54dcc-9207-4028-a5da-4ceeed9427c5",
+  "name": "Happy New Year - Individual Explosion Edits",
+  "createdAt": "2026-12-31T12:41:30.068820Z",
+  "modifiedAt": "2026-12-31T12:41:30.068820Z",
+  "lastOpenedAt": "2026-12-31T12:41:30.068820Z",
+  "app": {
+    "platform": "windows",
+    "version": "3.0.0.0"
+  },
+  "keepSources": true,
+  "sources": {
+    "screen": {
+      "file": "Happy-New-Year-Silent-1080p.mp4",
+      "width": 1920,
+      "height": 1080,
+      "frameRate": 30,
+      "duration": 12.0,
+      "external": false
+    },
+    "camera": null,
+    "events": null
+  },
+  "mediaSources": [
+    {
+      "id": "8ed0e15e-26aa-4670-a560-e834e150402c",
+      "kind": "flatVideo",
+      "sources": {
+        "screen": {
+          "file": "Happy-New-Year-Silent-1080p.mp4",
+          "width": 1920,
+          "height": 1080,
+          "frameRate": 30,
+          "duration": 12.0,
+          "external": false
+        },
+        "camera": null,
+        "events": null
+      }
+    }
+  ],
+  "timeline": {
+    "clips": [
+      {
+        "id": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceId": "8ed0e15e-26aa-4670-a560-e834e150402c",
+        "name": "Original silent animation - 360 frames",
+        "sourceStart": 0,
+        "sourceEnd": 12,
+        "edits": {
+          "trimStart": 0,
+          "trimEnd": 12,
+          "cuts": [],
+          "speed": []
+        },
+        "screen": {
+          "cornerRadius": 0,
+          "shadow": 0,
+          "crop": null
+        },
+        "camera": {
+          "shape": "circle",
+          "cornerRadius": 0.12,
+          "mirror": true,
+          "borderWidth": 0,
+          "borderColor": "#FFFFFF",
+          "shadow": 0.35,
+          "crop": null,
+          "cutout": "none"
+        },
+        "scenes": [
+          {
+            "start": 0,
+            "layout": "screen",
+            "bubble": {
+              "anchor": "bottomRight",
+              "size": 0.24,
+              "offsetX": 0,
+              "offsetY": 0
+            },
+            "split": {
+              "cameraSide": "trailing",
+              "cameraFraction": 0.3
+            },
+            "transition": {
+              "kind": "cut",
+              "duration": 0.35
+            }
+          }
+        ],
+        "zooms": [],
+        "audio": {
+          "muted": true,
+          "volume": 0,
+          "systemVolume": 0,
+          "microphoneVolume": 0
+        },
+        "overlays": {
+          "clicks": {
+            "enabled": false,
+            "color": "#0A84FF",
+            "size": 40,
+            "strokeWidth": 3,
+            "opacity": 0.85,
+            "duration": 0.45
+          },
+          "cursor": {
+            "enabled": false,
+            "size": 1,
+            "smoothing": 0.5,
+            "hideWhenIdle": false,
+            "idleDelay": 2
+          },
+          "branding": false,
+          "annotations": [],
+          "captions": {
+            "enabled": false,
+            "size": "medium",
+            "position": "bottom",
+            "appearance": "classicOutline"
+          }
+        },
+        "captions": {
+          "cues": []
+        }
+      }
+    ],
+    "audioSources": [
+      {
+        "id": "db936a50-c649-4b84-a447-c888c2b05982",
+        "file": "narration-explosion-01.wav",
+        "duration": 0.972
+      },
+      {
+        "id": "061bc086-53bf-4894-bce4-877681a6ca05",
+        "file": "narration-explosion-02.wav",
+        "duration": 0.6445
+      },
+      {
+        "id": "54b31b32-5d69-4752-a36c-3b597eed0147",
+        "file": "narration-explosion-03.wav",
+        "duration": 0.5195
+      },
+      {
+        "id": "f3e647e8-30ff-4258-ad4b-863ccb08b3e7",
+        "file": "narration-explosion-04.wav",
+        "duration": 0.22
+      },
+      {
+        "id": "6e2096e5-3568-42ca-b6f9-d688ab61e532",
+        "file": "narration-explosion-05.wav",
+        "duration": 0.22
+      },
+      {
+        "id": "ad33b272-dbd3-40d2-bdd9-6bfc43100dda",
+        "file": "narration-explosion-06.wav",
+        "duration": 0.22
+      },
+      {
+        "id": "60401e42-4702-45eb-b3d2-29c09ef46c86",
+        "file": "narration-explosion-07.wav",
+        "duration": 1.38
+      },
+      {
+        "id": "c762af93-539a-4f0d-83c3-f37d88de9f0d",
+        "file": "narration-explosion-08.wav",
+        "duration": 0.3745
+      },
+      {
+        "id": "02c2c549-a233-4c77-8327-899c37525873",
+        "file": "narration-explosion-09.wav",
+        "duration": 0.472
+      },
+      {
+        "id": "1225fac2-d4d5-441f-a6d8-fa6df7cea32f",
+        "file": "narration-explosion-10.wav",
+        "duration": 1.38
+      },
+      {
+        "id": "082d48cb-0604-4f09-bc71-d586f2fe72fd",
+        "file": "narration-explosion-11.wav",
+        "duration": 0.22
+      },
+      {
+        "id": "bf7919f3-a592-43ed-bca5-2a5dc7911254",
+        "file": "narration-explosion-12.wav",
+        "duration": 1.38
+      },
+      {
+        "id": "8a0c9b7c-2fb0-47c3-9591-5a932d9f372f",
+        "file": "narration-explosion-13.wav",
+        "duration": 0.472
+      },
+      {
+        "id": "a8e73ef2-b98c-4b6f-8d13-73a728c10cae",
+        "file": "narration-explosion-14.wav",
+        "duration": 0.4095
+      },
+      {
+        "id": "5a92a900-03fc-4472-8d99-3cd13a400dd1",
+        "file": "narration-explosion-15.wav",
+        "duration": 1.05
+      },
+      {
+        "id": "fc20eade-65b4-44f2-acf6-663cf6e2bad5",
+        "file": "narration-explosion-16.wav",
+        "duration": 0.22
+      },
+      {
+        "id": "a92e9c3a-bc4c-484e-8b55-1a3d9782cd1f",
+        "file": "narration-explosion-17.wav",
+        "duration": 0.22
+      },
+      {
+        "id": "c3bf3d81-1a99-4555-a92f-4ff66aa8b2e0",
+        "file": "narration-explosion-18.wav",
+        "duration": 0.2295
+      },
+      {
+        "id": "4c125094-2c2e-46d1-a297-46f33a71407e",
+        "file": "narration-explosion-19.wav",
+        "duration": 0.3045
+      },
+      {
+        "id": "0015c17a-1c10-4093-8e60-6044e8088a64",
+        "file": "narration-explosion-20.wav",
+        "duration": 1.05
+      },
+      {
+        "id": "a73bd3b5-cf0a-4ea8-88d2-0fdc411123da",
+        "file": "narration-explosion-21.wav",
+        "duration": 0.22
+      },
+      {
+        "id": "584d7e9d-a374-4a32-b63c-876f58306356",
+        "file": "narration-explosion-22.wav",
+        "duration": 0.22
+      },
+      {
+        "id": "4810af91-54f6-447b-80a6-f67a260b26b8",
+        "file": "narration-explosion-23.wav",
+        "duration": 0.547
+      },
+      {
+        "id": "6b828748-974b-4c23-8b6c-90847286df97",
+        "file": "narration-explosion-24.wav",
+        "duration": 1.05
+      },
+      {
+        "id": "816a63d2-5e94-4510-b670-60fe06be49ce",
+        "file": "narration-explosion-25.wav",
+        "duration": 0.22
+      },
+      {
+        "id": "c7b8bf67-e5aa-4bc3-b2a0-66f937b96d17",
+        "file": "narration-explosion-26.wav",
+        "duration": 0.792
+      },
+      {
+        "id": "30df98d8-e293-4774-adbb-e4378dc6d85f",
+        "file": "narration-explosion-27.wav",
+        "duration": 0.22
+      },
+      {
+        "id": "de32d789-a36b-423d-a4f3-d0cf191223ee",
+        "file": "narration-explosion-28.wav",
+        "duration": 0.6333333333333333
+      },
+      {
+        "id": "12fab0ba-222a-4483-a333-140bf2f5da51",
+        "file": "narration-remaining-ambience-and-tails.wav",
+        "duration": 12
+      }
+    ],
+    "audioClips": [
+      {
+        "id": "dab24535-5032-4a63-90bf-56fdabef05a7",
+        "sourceId": "db936a50-c649-4b84-a447-c888c2b05982",
+        "name": "Explosion 01 - frame 024 - Fireworks_piece.ogg",
+        "projectStart": 0.8,
+        "sourceStart": 0,
+        "sourceEnd": 0.972,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "4304b2eb-e077-4caf-bc75-176b3ae8d954",
+        "sourceId": "061bc086-53bf-4894-bce4-877681a6ca05",
+        "name": "Explosion 02 - frame 034 - Fireworks_piece.ogg",
+        "projectStart": 1.1333333333333333,
+        "sourceStart": 0,
+        "sourceEnd": 0.6445,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "b130176f-1454-4f88-91d9-1dec81ddfb1c",
+        "sourceId": "54b31b32-5d69-4752-a36c-3b597eed0147",
+        "name": "Explosion 03 - frame 052 - Fireworks.ogg",
+        "projectStart": 1.7333333333333334,
+        "sourceStart": 0,
+        "sourceEnd": 0.5195,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "2dd7fad8-d11b-4a04-8557-450476d2354f",
+        "sourceId": "f3e647e8-30ff-4258-ad4b-863ccb08b3e7",
+        "name": "Explosion 04 - frame 063 - Fireworks_piece.ogg",
+        "projectStart": 2.1,
+        "sourceStart": 0,
+        "sourceEnd": 0.22,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "77b32ea5-2446-4ad5-8bc5-13a150ca1241",
+        "sourceId": "6e2096e5-3568-42ca-b6f9-d688ab61e532",
+        "name": "Explosion 05 - frame 073 - Fireworks.ogg",
+        "projectStart": 2.433333333333333,
+        "sourceStart": 0,
+        "sourceEnd": 0.22,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "71c3e10b-75a4-40f2-8cfc-c420d2ef6679",
+        "sourceId": "ad33b272-dbd3-40d2-bdd9-6bfc43100dda",
+        "name": "Explosion 06 - frame 085 - Fireworks_piece.ogg",
+        "projectStart": 2.8333333333333335,
+        "sourceStart": 0,
+        "sourceEnd": 0.22,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "5101266d-66c3-46f1-8038-ef5de8856d34",
+        "sourceId": "60401e42-4702-45eb-b3d2-29c09ef46c86",
+        "name": "Explosion 07 - frame 094 - Fireworks_piece.ogg",
+        "projectStart": 3.1333333333333333,
+        "sourceStart": 0,
+        "sourceEnd": 1.38,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "4022180b-0429-451f-9552-5c4d4a21263a",
+        "sourceId": "c762af93-539a-4f0d-83c3-f37d88de9f0d",
+        "name": "Explosion 08 - frame 109 - Fireworks.ogg",
+        "projectStart": 3.6333333333333333,
+        "sourceStart": 0,
+        "sourceEnd": 0.3745,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "a6460791-0ae9-4b99-83ef-f437fc97e916",
+        "sourceId": "02c2c549-a233-4c77-8327-899c37525873",
+        "name": "Explosion 09 - frame 117 - Fireworks_piece.ogg",
+        "projectStart": 3.9,
+        "sourceStart": 0,
+        "sourceEnd": 0.472,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "db515f54-ae1d-4ff2-b3e5-7cd21912edbd",
+        "sourceId": "1225fac2-d4d5-441f-a6d8-fa6df7cea32f",
+        "name": "Explosion 10 - frame 128 - Fireworks_in_distance_5.ogg",
+        "projectStart": 4.266666666666667,
+        "sourceStart": 0,
+        "sourceEnd": 1.38,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "d9d16c40-01d7-4061-8b13-84c8d8eeaeae",
+        "sourceId": "082d48cb-0604-4f09-bc71-d586f2fe72fd",
+        "name": "Explosion 11 - frame 138 - Fireworks_piece.ogg",
+        "projectStart": 4.6,
+        "sourceStart": 0,
+        "sourceEnd": 0.22,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "172039f3-934a-4851-bcde-68ae86bfb70e",
+        "sourceId": "bf7919f3-a592-43ed-bca5-2a5dc7911254",
+        "name": "Explosion 12 - frame 148 - Fireworks_piece.ogg",
+        "projectStart": 4.933333333333334,
+        "sourceStart": 0,
+        "sourceEnd": 1.38,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "7322e64b-4be4-4c34-8017-2add53b2341a",
+        "sourceId": "8a0c9b7c-2fb0-47c3-9591-5a932d9f372f",
+        "name": "Explosion 13 - frame 157 - Fireworks.ogg",
+        "projectStart": 5.233333333333333,
+        "sourceStart": 0,
+        "sourceEnd": 0.472,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "a353e7a5-685d-4bdc-8270-ee4c2bd58515",
+        "sourceId": "a8e73ef2-b98c-4b6f-8d13-73a728c10cae",
+        "name": "Explosion 14 - frame 165 - Fireworks_piece.ogg",
+        "projectStart": 5.5,
+        "sourceStart": 0,
+        "sourceEnd": 0.4095,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "1634de7b-1cfd-4a39-b590-67b6a1a79896",
+        "sourceId": "5a92a900-03fc-4472-8d99-3cd13a400dd1",
+        "name": "Explosion 15 - frame 175 - Fireworks_piece.ogg",
+        "projectStart": 5.833333333333333,
+        "sourceStart": 0,
+        "sourceEnd": 1.05,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "911750a9-ef7f-48f2-a699-27f120019a24",
+        "sourceId": "fc20eade-65b4-44f2-acf6-663cf6e2bad5",
+        "name": "Explosion 16 - frame 183 - Fireworks.ogg",
+        "projectStart": 6.1,
+        "sourceStart": 0,
+        "sourceEnd": 0.22,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "5c6d92f8-dbf4-4733-8103-ddc8a83c1e5d",
+        "sourceId": "a92e9c3a-bc4c-484e-8b55-1a3d9782cd1f",
+        "name": "Explosion 17 - frame 193 - Fireworks.ogg",
+        "projectStart": 6.433333333333334,
+        "sourceStart": 0,
+        "sourceEnd": 0.22,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "b4bff49d-f86b-4694-bae8-6bb23bb0bb22",
+        "sourceId": "c3bf3d81-1a99-4555-a92f-4ff66aa8b2e0",
+        "name": "Explosion 18 - frame 200 - Fireworks_piece.ogg",
+        "projectStart": 6.666666666666667,
+        "sourceStart": 0,
+        "sourceEnd": 0.2295,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "c87c7500-ba01-4a33-ba5c-8baf69696e7b",
+        "sourceId": "4c125094-2c2e-46d1-a297-46f33a71407e",
+        "name": "Explosion 19 - frame 217 - Fireworks_piece.ogg",
+        "projectStart": 7.233333333333333,
+        "sourceStart": 0,
+        "sourceEnd": 0.3045,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "bff671ae-2348-489d-a63a-967732ca767f",
+        "sourceId": "0015c17a-1c10-4093-8e60-6044e8088a64",
+        "name": "Explosion 20 - frame 226 - Fireworks_piece.ogg",
+        "projectStart": 7.533333333333333,
+        "sourceStart": 0,
+        "sourceEnd": 1.05,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "6c0edf62-e48a-403b-ba4a-e02f1110502f",
+        "sourceId": "a73bd3b5-cf0a-4ea8-88d2-0fdc411123da",
+        "name": "Explosion 21 - frame 248 - Fireworks.ogg",
+        "projectStart": 8.266666666666667,
+        "sourceStart": 0,
+        "sourceEnd": 0.22,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "022fa6be-3b30-43bd-b8a3-f6e9cc7fe4cf",
+        "sourceId": "584d7e9d-a374-4a32-b63c-876f58306356",
+        "name": "Explosion 22 - frame 257 - Fireworks_piece.ogg",
+        "projectStart": 8.566666666666666,
+        "sourceStart": 0,
+        "sourceEnd": 0.22,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "e99a6201-759f-4eb9-8521-fd5ed385cfea",
+        "sourceId": "4810af91-54f6-447b-80a6-f67a260b26b8",
+        "name": "Explosion 23 - frame 273 - Fireworks.ogg",
+        "projectStart": 9.1,
+        "sourceStart": 0,
+        "sourceEnd": 0.547,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "b4ce502a-2070-448e-9f25-35abbaab1659",
+        "sourceId": "6b828748-974b-4c23-8b6c-90847286df97",
+        "name": "Explosion 24 - frame 283 - Fireworks_piece.ogg",
+        "projectStart": 9.433333333333334,
+        "sourceStart": 0,
+        "sourceEnd": 1.05,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "bf3c2434-1827-4f5a-b181-f29f5e74a60a",
+        "sourceId": "816a63d2-5e94-4510-b670-60fe06be49ce",
+        "name": "Explosion 25 - frame 302 - Fireworks_piece.ogg",
+        "projectStart": 10.066666666666666,
+        "sourceStart": 0,
+        "sourceEnd": 0.22,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "6c9b75cc-ab9c-4ec3-8e9c-4f6c59e2a71a",
+        "sourceId": "c7b8bf67-e5aa-4bc3-b2a0-66f937b96d17",
+        "name": "Explosion 26 - frame 311 - Fireworks_piece.ogg",
+        "projectStart": 10.366666666666667,
+        "sourceStart": 0,
+        "sourceEnd": 0.792,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "92f62af9-311e-48dc-80ae-9c514a423bd8",
+        "sourceId": "30df98d8-e293-4774-adbb-e4378dc6d85f",
+        "name": "Explosion 27 - frame 334 - Fireworks.ogg",
+        "projectStart": 11.133333333333333,
+        "sourceStart": 0,
+        "sourceEnd": 0.22,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "0eed07cd-5be7-4a83-8ddc-b3cd4349a667",
+        "sourceId": "de32d789-a36b-423d-a4f3-d0cf191223ee",
+        "name": "Explosion 28 - frame 341 - Fireworks_piece.ogg",
+        "projectStart": 11.366666666666667,
+        "sourceStart": 0,
+        "sourceEnd": 0.6333333333333333,
+        "volume": 1,
+        "muted": false
+      },
+      {
+        "id": "cfc64898-5295-45e0-a658-459f3c225057",
+        "sourceId": "12fab0ba-222a-4483-a333-140bf2f5da51",
+        "name": "Remaining ambience, launch whistles and overlapping tails (mix residual)",
+        "projectStart": 0,
+        "sourceStart": 0,
+        "sourceEnd": 12,
+        "volume": 1,
+        "muted": false
+      }
+    ]
+  },
+  "canvas": {
+    "size": {
+      "width": 1920,
+      "height": 1080
+    },
+    "aspect": "auto",
+    "padding": 0,
+    "background": {
+      "style": "solid",
+      "preset": null,
+      "primary": "#111827",
+      "secondary": null,
+      "gradientDirectionDegrees": 0,
+      "image": null
+    }
+  },
+  "screen": {
+    "cornerRadius": 0,
+    "shadow": 0,
+    "crop": null
+  },
+  "camera": {
+    "shape": "circle",
+    "cornerRadius": 0.12,
+    "mirror": true,
+    "borderWidth": 0,
+    "borderColor": "#FFFFFF",
+    "shadow": 0.35,
+    "crop": null,
+    "cutout": "none"
+  },
+  "scenes": [
+    {
+      "start": 0,
+      "layout": "screen",
+      "bubble": {
+        "anchor": "bottomRight",
+        "size": 0.24,
+        "offsetX": 0,
+        "offsetY": 0
+      },
+      "split": {
+        "cameraSide": "trailing",
+        "cameraFraction": 0.3
+      },
+      "transition": {
+        "kind": "cut",
+        "duration": 0.35
+      }
+    }
+  ],
+  "zooms": [],
+  "edits": {
+    "trimStart": 0,
+    "trimEnd": 12,
+    "cuts": [],
+    "speed": []
+  },
+  "audio": {
+    "muted": true,
+    "volume": 0,
+    "systemVolume": 0,
+    "microphoneVolume": 0
+  },
+  "overlays": {
+    "clicks": {
+      "enabled": false,
+      "color": "#0A84FF",
+      "size": 40,
+      "strokeWidth": 3,
+      "opacity": 0.85,
+      "duration": 0.45
+    },
+    "cursor": {
+      "enabled": false,
+      "size": 1,
+      "smoothing": 0.5,
+      "hideWhenIdle": false,
+      "idleDelay": 2
+    },
+    "branding": false,
+    "annotations": [],
+    "captions": {
+      "enabled": false,
+      "size": "medium",
+      "position": "bottom",
+      "appearance": "classicOutline"
+    }
+  },
+  "captions": {
+    "cues": []
+  },
+  "highlights": [
+    {
+      "id": "65a96148-ed64-4e09-9c19-a369f260c66d",
+      "name": "Explosion 01 - frame 024",
+      "in": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 0.8
+      },
+      "out": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 1.1333333333333333
+      }
+    },
+    {
+      "id": "05e62833-403a-4b58-9daf-ed0bd1cc5f34",
+      "name": "Explosion 02 - frame 034",
+      "in": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 1.1333333333333333
+      },
+      "out": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 1.7333333333333334
+      }
+    },
+    {
+      "id": "01679d03-ee82-4e59-87e3-79eaa71c8958",
+      "name": "Explosion 03 - frame 052",
+      "in": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 1.7333333333333334
+      },
+      "out": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 2.1
+      }
+    },
+    {
+      "id": "d753c630-5653-4122-ac77-05fd89079df9",
+      "name": "Explosion 04 - frame 063",
+      "in": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 2.1
+      },
+      "out": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 2.433333333333333
+      }
+    },
+    {
+      "id": "f339f458-ea76-4ee5-859d-f9f9a235d93d",
+      "name": "Explosion 05 - frame 073",
+      "in": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 2.433333333333333
+      },
+      "out": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 2.8333333333333335
+      }
+    },
+    {
+      "id": "babfdbbe-4559-4360-8eaf-eed2ae172d78",
+      "name": "Explosion 06 - frame 085",
+      "in": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 2.8333333333333335
+      },
+      "out": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 3.1333333333333333
+      }
+    },
+    {
+      "id": "e2bfda2a-4bfa-4746-aaf0-6b8aca628f94",
+      "name": "Explosion 07 - frame 094",
+      "in": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 3.1333333333333333
+      },
+      "out": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 3.6333333333333333
+      }
+    },
+    {
+      "id": "692db5ba-5b30-4534-96c5-afba9d9ff572",
+      "name": "Explosion 08 - frame 109",
+      "in": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 3.6333333333333333
+      },
+      "out": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 3.9
+      }
+    },
+    {
+      "id": "5a543834-c1e7-44d5-bb74-d4caf9045f0c",
+      "name": "Explosion 09 - frame 117",
+      "in": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 3.9
+      },
+      "out": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 4.266666666666667
+      }
+    },
+    {
+      "id": "a7115a01-7131-4b4c-9bb2-207a054f52cd",
+      "name": "Explosion 10 - frame 128",
+      "in": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 4.266666666666667
+      },
+      "out": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 4.6
+      }
+    },
+    {
+      "id": "6eba2bd6-e5c5-4717-a920-169d2f9d562e",
+      "name": "Explosion 11 - frame 138",
+      "in": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 4.6
+      },
+      "out": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 4.933333333333334
+      }
+    },
+    {
+      "id": "55273551-b94b-4466-98e6-9ef8940a884c",
+      "name": "Explosion 12 - frame 148",
+      "in": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 4.933333333333334
+      },
+      "out": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 5.233333333333333
+      }
+    },
+    {
+      "id": "da65e792-9b53-4930-a9ec-f846a1d1985c",
+      "name": "Explosion 13 - frame 157",
+      "in": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 5.233333333333333
+      },
+      "out": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 5.5
+      }
+    },
+    {
+      "id": "d5c25e3f-043a-43a9-b536-ff26f896a556",
+      "name": "Explosion 14 - frame 165",
+      "in": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 5.5
+      },
+      "out": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 5.833333333333333
+      }
+    },
+    {
+      "id": "96ed569a-8882-43b5-9c30-7c65d419c851",
+      "name": "Explosion 15 - frame 175",
+      "in": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 5.833333333333333
+      },
+      "out": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 6.1
+      }
+    },
+    {
+      "id": "994c8424-52a1-4cee-8f51-0dfef5798b59",
+      "name": "Explosion 16 - frame 183",
+      "in": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 6.1
+      },
+      "out": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 6.433333333333334
+      }
+    },
+    {
+      "id": "ab957838-4ce3-499c-9e11-a7732dbd9703",
+      "name": "Explosion 17 - frame 193",
+      "in": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 6.433333333333334
+      },
+      "out": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 6.666666666666667
+      }
+    },
+    {
+      "id": "b4706fe7-f1f3-46ce-8896-23304b2d2f5b",
+      "name": "Explosion 18 - frame 200",
+      "in": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 6.666666666666667
+      },
+      "out": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 7.233333333333333
+      }
+    },
+    {
+      "id": "7f551db6-c93c-4cbf-8381-775a5f6c07ea",
+      "name": "Explosion 19 - frame 217",
+      "in": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 7.233333333333333
+      },
+      "out": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 7.533333333333333
+      }
+    },
+    {
+      "id": "c81d983a-e494-40a1-b301-d51c57b1080a",
+      "name": "Explosion 20 - frame 226",
+      "in": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 7.533333333333333
+      },
+      "out": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 8.266666666666667
+      }
+    },
+    {
+      "id": "d057cb12-9cc5-483a-87be-1ce3cd32995b",
+      "name": "Explosion 21 - frame 248",
+      "in": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 8.266666666666667
+      },
+      "out": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 8.566666666666666
+      }
+    },
+    {
+      "id": "376666f4-aba9-4d30-8efc-78d4bc52b1e7",
+      "name": "Explosion 22 - frame 257",
+      "in": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 8.566666666666666
+      },
+      "out": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 9.1
+      }
+    },
+    {
+      "id": "7c7ed709-3ed5-4412-9243-ef105a9b88e0",
+      "name": "Explosion 23 - frame 273",
+      "in": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 9.1
+      },
+      "out": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 9.433333333333334
+      }
+    },
+    {
+      "id": "2952e919-f2a4-4319-972e-1aa0203f278b",
+      "name": "Explosion 24 - frame 283",
+      "in": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 9.433333333333334
+      },
+      "out": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 10.066666666666666
+      }
+    },
+    {
+      "id": "7b18138b-0b1e-43ce-ae52-94e9408dcb33",
+      "name": "Explosion 25 - frame 302",
+      "in": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 10.066666666666666
+      },
+      "out": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 10.366666666666667
+      }
+    },
+    {
+      "id": "c262ba37-516e-44bf-867a-fcbcec8d70da",
+      "name": "Explosion 26 - frame 311",
+      "in": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 10.366666666666667
+      },
+      "out": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 11.133333333333333
+      }
+    },
+    {
+      "id": "fcd5e99c-2205-4ed4-832f-fc0ce800e0a2",
+      "name": "Explosion 27 - frame 334",
+      "in": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 11.133333333333333
+      },
+      "out": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 11.366666666666667
+      }
+    },
+    {
+      "id": "62c27d5e-b595-472a-bed6-c8b7a2e3e5c4",
+      "name": "Explosion 28 - frame 341",
+      "in": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 11.366666666666667
+      },
+      "out": {
+        "clipId": "eade9f4c-29de-49aa-80b2-09a984f51cd6",
+        "sourceTime": 12
+      }
+    }
+  ],
+  "exports": []
+}

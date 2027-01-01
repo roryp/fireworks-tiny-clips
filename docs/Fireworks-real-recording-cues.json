@@ -1,0 +1,170 @@
+[
+  {
+    "time": 0.8,
+    "source": "Fireworks_piece.ogg",
+    "source_attack": 25.76,
+    "duration": 0.972
+  },
+  {
+    "time": 1.1333333333333333,
+    "source": "Fireworks_piece.ogg",
+    "source_attack": 37.17,
+    "duration": 0.6445
+  },
+  {
+    "time": 1.7333333333333334,
+    "source": "Fireworks.ogg",
+    "source_attack": 64.9625,
+    "duration": 0.5195
+  },
+  {
+    "time": 2.1,
+    "source": "Fireworks_piece.ogg",
+    "source_attack": 31.3875,
+    "duration": 0.22
+  },
+  {
+    "time": 2.433333333333333,
+    "source": "Fireworks.ogg",
+    "source_attack": 91.245,
+    "duration": 0.22
+  },
+  {
+    "time": 2.8333333333333335,
+    "source": "Fireworks_piece.ogg",
+    "source_attack": 20.705,
+    "duration": 0.22
+  },
+  {
+    "time": 3.1333333333333333,
+    "source": "Fireworks_piece.ogg",
+    "source_attack": 50.2525,
+    "duration": 1.38
+  },
+  {
+    "time": 3.6333333333333333,
+    "source": "Fireworks.ogg",
+    "source_attack": 85.69,
+    "duration": 0.3745
+  },
+  {
+    "time": 3.9,
+    "source": "Fireworks_piece.ogg",
+    "source_attack": 23.5,
+    "duration": 0.472
+  },
+  {
+    "time": 4.266666666666667,
+    "source": "Fireworks_in_distance_5.ogg",
+    "source_attack": 42.9925,
+    "duration": 1.38
+  },
+  {
+    "time": 4.6,
+    "source": "Fireworks_piece.ogg",
+    "source_attack": 44.025,
+    "duration": 0.22
+  },
+  {
+    "time": 4.933333333333334,
+    "source": "Fireworks_piece.ogg",
+    "source_attack": 52.3325,
+    "duration": 1.38
+  },
+  {
+    "time": 5.233333333333333,
+    "source": "Fireworks.ogg",
+    "source_attack": 96.415,
+    "duration": 0.472
+  },
+  {
+    "time": 5.5,
+    "source": "Fireworks_piece.ogg",
+    "source_attack": 28.895,
+    "duration": 0.4095
+  },
+  {
+    "time": 5.833333333333333,
+    "source": "Fireworks_piece.ogg",
+    "source_attack": 29.9525,
+    "duration": 1.05
+  },
+  {
+    "time": 6.1,
+    "source": "Fireworks.ogg",
+    "source_attack": 77.8025,
+    "duration": 0.22
+  },
+  {
+    "time": 6.433333333333334,
+    "source": "Fireworks.ogg",
+    "source_attack": 87.945,
+    "duration": 0.22
+  },
+  {
+    "time": 6.666666666666667,
+    "source": "Fireworks_piece.ogg",
+    "source_attack": 26.7675,
+    "duration": 0.2295
+  },
+  {
+    "time": 7.233333333333333,
+    "source": "Fireworks_piece.ogg",
+    "source_attack": 43.24,
+    "duration": 0.3045
+  },
+  {
+    "time": 7.533333333333333,
+    "source": "Fireworks_piece.ogg",
+    "source_attack": 47.8325,
+    "duration": 1.05
+  },
+  {
+    "time": 8.266666666666667,
+    "source": "Fireworks.ogg",
+    "source_attack": 69.715,
+    "duration": 0.22
+  },
+  {
+    "time": 8.566666666666666,
+    "source": "Fireworks_piece.ogg",
+    "source_attack": 33.995,
+    "duration": 0.22
+  },
+  {
+    "time": 9.1,
+    "source": "Fireworks.ogg",
+    "source_attack": 94.1075,
+    "duration": 0.547
+  },
+  {
+    "time": 9.433333333333334,
+    "source": "Fireworks_piece.ogg",
+    "source_attack": 35.0075,
+    "duration": 1.05
+  },
+  {
+    "time": 10.066666666666666,
+    "source": "Fireworks_piece.ogg",
+    "source_attack": 36.3525,
+    "duration": 0.22
+  },
+  {
+    "time": 10.366666666666667,
+    "source": "Fireworks_piece.ogg",
+    "source_attack": 39.185,
+    "duration": 0.792
+  },
+  {
+    "time": 11.133333333333333,
+    "source": "Fireworks.ogg",
+    "source_attack": 80.4275,
+    "duration": 0.22
+  },
+  {
+    "time": 11.366666666666667,
+    "source": "Fireworks_piece.ogg",
+    "source_attack": 40.12,
+    "duration": 1.05
+  }
+]

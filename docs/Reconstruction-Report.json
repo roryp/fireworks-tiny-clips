@@ -1,0 +1,11 @@
+{
+  "clips": 28,
+  "remaining_bed": true,
+  "picture_frames": 360,
+  "sample_exact_sum": true,
+  "original_master_rms": 2638.3230887068485,
+  "residual_rms": 1637.8171689006253,
+  "source_cut_correlation": 0.79089547524171,
+  "stem_gain_safety_scale": 0.8681255332467198,
+  "note": "Real recordings cut at documented attack points and fitted to approved mastered stereo. Residual is not independently recorded ambience; it contains unmatched components and tails. Muting or moving a cut may leave some effect in this residual. Sum at unity reconstructs approved PCM before Studio export."
+}
