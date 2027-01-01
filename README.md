@@ -1,8 +1,10 @@
 # Happy New Year — cinematic fireworks with Tiny Clips
 
+[LinkedIn article]( https://www.linkedin.com/pulse/from-new-years-idea-fireworks-tiny-clips-rory-preddy--6dnff/)
+
 A 12-second original fireworks animation made using GPT-6.3 Astra persistent reasoning and a procedural Python particle renderer, followed by real-recording sound design and an editable Tiny Clips Studio 3 timeline.
 
-This is the project behind Rory Preddy's [LinkedIn article](https://www.linkedin.com/pulse/from-new-years-idea-fireworks-tiny-clips-rory-preddy--6dnff/). Thanks to James Montemagno for [Tiny Clips](https://tinyclips.app/).
+Thanks to James Montemagno for [Tiny Clips](https://tinyclips.app/).
 
 ## Quick start: exact editable project
 
